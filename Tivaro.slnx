@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Tivaro.Domain/Tivaro.Domain.csproj" />
+  <Project Path="Tivaro.Infrastructure/Tivaro.Infrastructure.csproj" />
+</Solution>
