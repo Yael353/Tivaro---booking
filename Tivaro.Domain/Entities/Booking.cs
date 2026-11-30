@@ -19,7 +19,7 @@ namespace Tivaro.Domain.Entities
             EndTime = endTime;
         }
 
-        public void Rescheduel(DateTime newStartTime, DateTime newEndTime)
+        public void Reschedule(DateTime newStartTime, DateTime newEndTime)
         {
             ValidateTime(newStartTime, newEndTime);
             StartTime = newStartTime;
