@@ -69,4 +69,28 @@ public class BookingTests
         Assert.Equal(newEndTime, booking.EndTime);
 
     }
+
+    [Theory]
+    [InlineData(15, 14)]
+    [InlineData(15, 15)]
+    [InlineData(18, 19)]
+    public void Booking_WithInvalidTimes_ThrowsArgumentException(
+    int startHour,
+    int endHour)
+    {
+        // Arrange
+
+        DateTime startTime = new DateTime(2026, 12, 01, startHour, 0, 0  );
+        DateTime endTime = new DateTime(2026, 12, 01, endHour, 0, 0  );
+
+
+        // Act
+        Action action = () => new Booking(
+            Guid.NewGuid(),
+            startTime,
+            endTime);
+
+        //Assert
+        Assert.Throws<ArgumentException>(action);
+    }
 }
