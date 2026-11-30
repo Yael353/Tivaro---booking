@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Tivaro.Domain.Tests/Tivaro.Domain.Tests.csproj" Id="8d93bdc5-af72-4958-935b-4baac467fe5a" />
   <Project Path="Tivaro.Domain/Tivaro.Domain.csproj" />
   <Project Path="Tivaro.Infrastructure/Tivaro.Infrastructure.csproj" />
 </Solution>
